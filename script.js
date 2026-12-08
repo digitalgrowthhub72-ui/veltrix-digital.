@@ -19,7 +19,7 @@
   $$('[data-book]').forEach(function (a) { a.href = D.booking.replace('?gv=true', ''); a.target = '_blank'; a.rel = 'noopener'; });
   var bf = $('#bookFrame'); if (bf) bf.src = D.booking;
   $$('[data-fb]').forEach(function (a) { a.href = D.facebook; });
-  $$('[data-mail]').forEach(function (a) { a.href = 'mailto:' + D.email + '?subject=' + encodeURIComponent('Website enquiry'); });
+  $$('[data-mail]').forEach(function (a) { a.href = 'mailto:' + D.email + '?subject=' + encodeURIComponent('AI video enquiry'); });
   var yr = $('#year'); if (yr) yr.textContent = new Date().getFullYear();
 
   /* ---------- Let's talk modal ---------- */
@@ -27,7 +27,7 @@
   function openTalk(msg) {
     var text = msg || D.defaultMessage;
     $('#talkWa').href = waLink(text);
-    $('#talkMail').href = 'mailto:' + D.email + '?subject=' + encodeURIComponent('Website enquiry') + '&body=' + encodeURIComponent(text);
+    $('#talkMail').href = 'mailto:' + D.email + '?subject=' + encodeURIComponent('AI video enquiry') + '&body=' + encodeURIComponent(text);
     $('#talkUp').href = D.upwork;
     lastFocus = document.activeElement;
     talk.hidden = false;
@@ -52,17 +52,9 @@
 
   /* ---------- Services ---------- */
   var services = [
-    ['i-monitor', 'Website Design', 'Modern websites that communicate your business clearly and professionally.'],
-    ['i-refresh', 'Website Redesign', 'Give an outdated website a fresh, more user-friendly experience.'],
-    ['i-layout', 'Landing Page Design', 'Focused pages for a specific product, service or campaign.'],
-    ['i-phone', 'Responsive Web Design', 'Websites that work properly on phones, tablets and computers.'],
-    ['i-layers', 'Website Setup & Structure', 'Organised pages, content and navigation for a better user experience.'],
-    ['i-search', 'Basic SEO', 'Simple, solid practices that help improve your website’s visibility.'],
-    ['i-chart', 'Digital Marketing Support', 'Connecting your website with your wider online marketing activities.'],
-    ['i-pen', 'Visual & Brand Design', 'Supporting visuals that keep your brand looking professional.'],
-    ['i-video', 'AI Promo & Ad Videos', 'Short, eye-catching AI-made videos that promote your business, product or offer.'],
-    ['i-video', 'AI Social Media Videos', 'Reels, shorts and clips made to keep your social media active and engaging.'],
-    ['i-video', 'AI Explainer & Product Videos', 'Clear videos that explain what you do or show how your product works.'],
+    ['i-user', 'AI UGC Videos', 'Creator-style videos where an AI presenter shares your product in a natural, social-first way.'],
+    ['i-chart', 'AI Product Ads & Promos', 'Short, eye-catching AI videos that showcase your product, offer or brand.'],
+    ['i-phone', 'Social Media Reels & Shorts', 'Vertical videos with captions and motion, made for Reels, TikTok and YouTube Shorts.'],
     ['i-video', 'AI Avatar & Presenter Videos', 'Presenter-style videos that deliver your message on screen with an AI avatar.']
   ];
   var sg = $('#servicesGrid');
