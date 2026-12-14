@@ -44,8 +44,16 @@ window.VELTRIX = {
       description: "An AI-generated product ad concept for a lip balm range, highlighting key benefits with product close-ups and on-screen text." },
     { title: "AI Promo Video: Fruit Splash", category: "Promo", image: "assets/portfolio/ai-fruit-splash-promo.jpg", video: "assets/portfolio/ai-fruit-splash-promo.mp4", position: "center", link: "",
       description: "A bold AI-generated promo video concept with a dynamic fruit and liquid splash, made to grab attention in seconds." },
-    { title: "AI Avatar Video (Sample Coming Soon)", category: "Avatar", image: "", position: "center", link: "",
-      description: "Placeholder: sample coming soon. Replace with a real AI video project." },
+    { title: "AI UGC Video: Portable Blender", category: "UGC", image: "assets/portfolio/ai-ugc-blender.jpg", video: "assets/portfolio/ai-ugc-blender.mp4", position: "center 30%", link: "",
+      description: "An AI-generated UGC-style video concept where a creator demonstrates a portable blender, from blending to the first sip." },
+    { title: "AI Product Ad Video: Luxury Handbag", category: "Product Ads", image: "assets/portfolio/ai-handbag-ad.jpg", video: "assets/portfolio/ai-handbag-ad.mp4", position: "center 40%", link: "",
+      description: "An AI-generated product ad concept showcasing a designer-style handbag with a stylish walk through elegant locations." },
+    { title: "AI UGC Video: Burger Review", category: "UGC", image: "assets/portfolio/ai-ugc-burger.jpg", video: "assets/portfolio/ai-ugc-burger.mp4", position: "center", link: "",
+      description: "An AI-generated UGC-style food video concept with a creator reviewing a burger, mixing close-up food shots and on-camera reactions." },
+    { title: "AI UGC Video: Headphones", category: "UGC", image: "assets/portfolio/ai-ugc-headphones.jpg", video: "assets/portfolio/ai-ugc-headphones.mp4", position: "center", link: "",
+      description: "An AI-generated UGC-style product video concept where a creator tries and talks through a pair of headphones." },
+    { title: "AI Avatar Video: Productivity Planner", category: "Avatar", image: "assets/portfolio/ai-avatar-planner.jpg", video: "assets/portfolio/ai-avatar-planner.mp4", position: "center", link: "",
+      description: "An AI-generated presenter-style video concept where an AI avatar walks through a digital productivity planner on screen." },
   ],
 
   /* ---------------------------------------------------------------
